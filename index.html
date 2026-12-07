@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Suq — Ethiopian craft, delivered to your door</title>
+<meta name="description" content="Suq takes Ethiopian handmade products from artisan to a buyer's doorstep: story, payment, export, shipping, duties and returns handled as one chain." />
+<style>
+  :root{
+    --ink:#241A14;
+    --ink-soft:#5C4A3D;
+    --paper:#FBF7F1;
+    --card:#FFFFFF;
+    --line:#E6DCCE;
+    --clay:#A8502E;
+    --olive:#4F5D3A;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--olive)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  header{border-bottom:1px solid var(--line);background:rgba(251,247,241,.93);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+  .mark{width:26px;height:26px;border-radius:50%;background:var(--clay);position:relative;flex:none}
+  .mark:after{content:"";position:absolute;inset:7px;border-radius:50%;border:1.6px solid #FBF7F1}
+  nav{display:flex;gap:26px;font-size:14.5px}
+  nav a{color:var(--ink-soft);text-decoration:none}
+  nav a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--ink);color:#FBF7F1;text-decoration:none;padding:11px 20px;border-radius:8px;font-size:14.5px;font-weight:600}
+  .btn:hover{background:var(--clay)}
+  .hero{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+  .eyebrow{font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:22px}
+  h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06;letter-spacing:-.03em;margin:0 0 22px;font-weight:700;max-width:18ch}
+  .lede{font-size:clamp(17px,2vw,20px);line-height:1.55;color:var(--ink-soft);max-width:60ch;margin:0 0 34px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .ghost{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;font-size:14.5px}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:13px;font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 26px;font-weight:600}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .stat{background:var(--card);padding:24px 22px}
+  .stat b{display:block;font-size:30px;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+  .stat span{font-size:14px;color:var(--ink-soft);line-height:1.45;display:block}
+  .stat i{font-style:normal;font:400 11.5px var(--mono);color:#8A7B6C;display:block;margin-top:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 22px}
+  .card h3{margin:0 0 10px;font-size:16.5px}
+  .card p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+  .step{font:600 11.5px var(--mono);color:var(--clay);letter-spacing:.1em;display:block;margin-bottom:14px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line)}
+  th{font:600 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+  .two{display:grid;grid-template-columns:1.1fr .9fr;gap:48px}
+  ul.checks{list-style:none;padding:0;margin:0}
+  ul.checks li{position:relative;padding-left:26px;margin-bottom:12px;font-size:14.5px;color:var(--ink-soft)}
+  ul.checks li:before{content:"";position:absolute;left:2px;top:7px;width:9px;height:9px;border-radius:50%;border:2px solid var(--olive)}
+  .note{font-size:13.5px;color:#7E7062;border-left:2px solid var(--clay);padding-left:14px;margin-top:26px}
+  footer{padding:44px 0 60px;font-size:13.5px;color:#7E7062}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
+  @media (max-width:760px){nav{display:none}.two{grid-template-columns:1fr;gap:34px}.hero{padding:60px 0 48px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/"><span class="mark"></span>Suq</a>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#chain">The chain</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#operator">Operator</a>
+    </nav>
+    <a class="btn" href="#contact">Talk to us</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <p class="eyebrow">Craft export · Addis Ababa</p>
+  <h1>Ethiopian craft, delivered to your door.</h1>
+  <p class="lede">A buyer in Toronto or Dubai should be able to order a Debre Damo chair, a woven basket or a
+  silkscreen painting from an Ethiopian artisan and have it arrive at their door - with the artisan's story
+  attached and the artisan paid. Today that chain does not exist.</p>
+  <div class="hero-actions">
+    <a class="btn" href="#chain">See the chain</a>
+    <a class="ghost" href="#pilot">What the pilot measures</a>
+  </div>
+</div>
+
+<section id="problem">
+  <div class="wrap">
+    <h2>The gap</h2>
+    <div class="stats">
+      <div class="stat"><b>ETB 8,913</b><span>for one artisan to send a single 1 kg parcel alone from Addis Ababa to the US</span><i>Ethiopost calculator, Oct 2026</i></div>
+      <div class="stat"><b>$10.46bn</b><span>spent on handmade goods by 86.5 million buyers on one marketplace in 2025</span><i>Etsy annual report, 2025</i></div>
+      <div class="stat"><b>$1.0M</b><span>Rwanda's entire handwoven basket exports in 2023 - what one neighbouring craft sector earns abroad</span><i>UN Comtrade</i></div>
+      <div class="stat"><b>1.4M</b><span>international visitors a year meet Ethiopian craft in person, then cannot buy again once home</span><i>ETTE, 2026</i></div>
+    </div>
+    <p class="note">The product is not the problem. The chain behind it is: payment, export, shipping, duties,
+    returns and service, none of which an individual artisan can assemble.</p>
+  </div>
+</section>
+
+<section id="chain">
+  <div class="wrap">
+    <h2>The chain we build</h2>
+    <div class="grid">
+      <div class="card"><span class="step">01 · Story</span><h3>Artisan attached</h3><p>Every listing carries the maker's name, place, technique and photographs, so the product sells for what it is.</p></div>
+      <div class="card"><span class="step">02 · Payment</span><h3>Cards from anywhere</h3><p>A merchant entity that can accept international cards, with settlement and payout to artisans in birr.</p></div>
+      <div class="card"><span class="step">03 · Export</span><h3>One consolidated shipment</h3><p>Orders pooled weekly, exported once with correct HS codes, instead of each artisan posting alone at retail rates.</p></div>
+      <div class="card"><span class="step">04 · Delivery</span><h3>Doorstep, duties handled</h3><p>Stock held in a destination warehouse, prepaid domestic labels, duties and taxes calculated at checkout.</p></div>
+      <div class="card"><span class="step">05 · Returns</span><h3>A way back</h3><p>Returns and breakage handled from the destination warehouse, not by asking the artisan to refund from Addis.</p></div>
+      <div class="card"><span class="step">06 · Income</span><h3>Artisan paid, recorded</h3><p>Income per sale recorded for every product, so the artisan's share is visible rather than assumed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pilot">
+  <div class="wrap two">
+    <div>
+      <h2>What the pilot measures</h2>
+      <table>
+        <tr><th>Measure</th><th>Baseline</th></tr>
+        <tr><td>Orders delivered abroad</td><td>countries reached</td></tr>
+        <tr><td>Shipping cost per parcel</td><td>vs sending it alone (ETB 8,913 / kg)</td></tr>
+        <tr><td>Delivery time and payment success</td><td>per order</td></tr>
+        <tr><td>Income per sale to each artisan</td><td>recorded per product</td></tr>
+      </table>
+      <p class="note">Twelve weeks on real operations with the Ethiopian Tourist Trading Enterprise, after a
+      four-week immersion in Addis Ababa. The test is parcels landed, not pages built.</p>
+    </div>
+    <div>
+      <h2>How it stays honest</h2>
+      <ul class="checks">
+        <li>Stock consigned by ETTE - we do not buy inventory to prove demand.</li>
+        <li>Artisan paid per sale, with the figure recorded and reported.</li>
+        <li>Duties shown at checkout, never billed after delivery.</li>
+        <li>One destination market first, then the second.</li>
+        <li>No product claim we cannot show in a tracking record.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="operator">
+  <div class="wrap two">
+    <div>
+      <h2>Who runs the chain</h2>
+      <p style="font-size:16px;color:var(--ink-soft);max-width:56ch">
+        Six years running Amazon FBA across 500+ SKUs, including cross-border distribution between Canada and
+        the United States: consolidated inbound freight, prepaid carrier labels, customs and duty handling,
+        third-party warehouse stock, doorstep delivery and returns for thousands of units. The chain this
+        challenge describes is the chain already operated commercially, at own cost and risk.
+      </p>
+      <p style="font-size:15px;color:var(--ink-soft);max-width:56ch">
+        Alongside that, family background inside the enterprise: over twenty years at the Ethiopian Tourist
+        Trading Enterprise, which is where the branch, supplier and handicraft detail in this plan comes from.
+      </p>
+    </div>
+    <div>
+      <h2>Status</h2>
+      <p style="font-size:14.5px;color:var(--ink-soft);max-width:44ch">
+        Pre-launch. Applying to the KAMA 2026 programme with the Ethiopian Tourist Trading Enterprise on the
+        challenge <em>"A marketplace to the world's doors."</em> No sales claims are made here.
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div>
+      <div style="font-weight:600;color:var(--ink);margin-bottom:4px">Suq</div>
+      <div>Addis Ababa, Ethiopia</div>
+    </div>
+    <div style="text-align:right">
+      <a href="mailto:hello@suq.et">hello@suq.et</a><br>
+      <span>© 2026 Suq</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
